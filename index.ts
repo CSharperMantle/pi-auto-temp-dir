@@ -46,10 +46,8 @@ export default function (pi: ExtensionAPI) {
       message: {
         customType: 'pi-auto-temp-dir',
         content: [
-          '---',
           `NOTE: For this session, use \`${tempDirAbs}\` if you need to create or store temporary files.`,
           'Create this directory on-demand at your discretion.',
-          '---',
         ].join('\n'),
         display: true,
       },
