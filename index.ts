@@ -1,5 +1,6 @@
 import type { ExtensionAPI } from '@earendil-works/pi-coding-agent'
 import { wordlists } from 'bip39'
+import os from 'node:os'
 import path from 'node:path'
 
 function choose<T>(arr: readonly T[]): T {
@@ -18,7 +19,7 @@ function genName(words: number, maxNum: number): string {
 const CONFIG = {
   words: 3,
   maxNum: 9999,
-  baseDir: '/tmp',
+  baseDir: os.tmpdir(),
 } as const
 
 export default function (pi: ExtensionAPI) {
